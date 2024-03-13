@@ -1,0 +1,2 @@
+Welcome to the extention wiki!
+i want to create  a system that will allows students to find venue for studing when they are at home ,,,then enter the system by login to their acc and then select venue and press the generator button ,,, the button should provide the outputs such average number of student in the class, temperature, and then provide status either the class is best to study or not
